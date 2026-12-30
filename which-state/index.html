@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Which American State?</title>
+<meta name="description" content="Real 2026 news. Match each story to the state where it happened.">
+<meta property="og:title" content="Which American State?">
+<meta property="og:description" content="Real 2026 news. Match each story to the state where it happened.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a63b8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a63b8'/%3E%3Cpath d='M16 5l3.2 7 7.6.9-5.6 5.2 1.5 7.5-6.7-3.8-6.7 3.8 1.5-7.5-5.6-5.2 7.6-.9z' fill='%23ffd34d'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>
+@font-face{font-family:Rubik;font-weight:400;font-display:swap;src:url(../fonts/rubik-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Rubik;font-weight:500;font-display:swap;src:url(../fonts/rubik-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Rubik;font-weight:800;font-display:swap;src:url(../fonts/rubik-latin-800-normal.woff2) format("woff2")}
+:root{color-scheme:light dark;--sea:light-dark(#0a63b8,#0a3f78);--bg:light-dark(#fff,#0b1d31);--ink:light-dark(#0d2238,#eef5fc);--soft:light-dark(#4a5d70,#a9bdd0);--line:light-dark(#d5dfe8,#27415c);--chip:light-dark(#eaf2fa,#18344f);--sun:#ffd34d;--red:light-dark(#c92f17,#ff8d78);--redbg:light-dark(#ffe6e0,#4b1d15);--ok:light-dark(#0b6b3a,#7fe0a8);--okbg:light-dark(#dcf5e6,#0f3d27)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{-webkit-text-size-adjust:100%}body{margin:0;-webkit-tap-highlight-color:transparent;background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-action:manipulation;min-height:44px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.w{max-width:760px;margin:auto;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}button{transition:transform .12s}button:active{transform:scale(.97)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<div id="home">
+<style>
+header{background:var(--sea);color:#fff;overflow:hidden;padding-top:env(safe-area-inset-top,0px)}
+header .w{position:relative;height:clamp(196px,54vw,238px)}
+h1{font-size:clamp(44px,13vw,64px);font-weight:800;line-height:.95;margin:0;padding-top:26px;position:relative;z-index:1}
+header p{margin:14px 0 0;max-width:135px;position:relative;z-index:1;font-size:17px;line-height:1.35}
+header svg:not(.ic){position:absolute;right:-90px;top:20px;width:330px}
+#day{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:var(--sun);color:#0d2238;border-radius:18px;padding:14px 16px;margin-top:-26px;position:relative;z-index:2}
+#day b{display:block;font-size:22px;font-weight:800;line-height:1.15}#day span{font-size:15px;line-height:1.3}
+#day i{font-style:normal;font-weight:800;font-size:26px;line-height:1;flex:none;width:52px;height:52px;border-radius:14px;background:#0d2238;color:var(--sun);display:grid;place-items:center}
+#ny{display:block;width:100%;text-align:left;background:#0d2238;color:#fff;border-radius:18px;padding:18px 16px;margin-top:-26px;position:relative;z-index:2;overflow:hidden;background-image:radial-gradient(circle,#ffd34d 2.5px,transparent 3px),radial-gradient(circle,#f4482e 3px,transparent 3.5px),radial-gradient(circle,#5db7f0 2.5px,transparent 3px);background-size:34px 38px,46px 42px,40px 50px;background-position:right 6px top 4px,right 18px top 14px,right 0 top 20px;background-repeat:repeat-y,repeat-y,repeat-y}
+#ny b{display:block;font-size:26px;font-weight:800;line-height:1.15}#ny span{font-size:15px}#ny div{max-width:82%;padding-block:8px}
+.veil{cursor:pointer;position:fixed;inset:0;background:#0009;z-index:6;display:flex;align-items:flex-end}
+.cho{cursor:default;background:var(--bg);border-radius:22px 22px 0 0;width:100%;max-width:760px;margin:0 auto;padding:16px 16px calc(20px + env(safe-area-inset-bottom,0px));animation:up .22s ease-out;max-height:88%;overflow-y:auto}
+.ct{display:flex;align-items:center;gap:12px}.ct h2{flex:1;font-size:26px;font-weight:800;line-height:1.1;margin:0}.ct h2:focus{outline:0}
+#copts button{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:56px;border-bottom:1px solid var(--line);text-align:left}#copts button:last-child{border:0}
+#copts b{display:block;font-weight:500;font-size:18px;color:var(--ink)}#copts span{color:var(--soft);font-size:15px;line-height:1.35;padding:10px 0}#copts em{font-style:normal;font-size:15px;color:var(--ink);flex:none;max-width:38%;text-align:right}
+.ib{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;flex:none;padding:0}
+.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+#gear{position:absolute;right:8px;top:8px;z-index:2;background:#0a3f78cc;color:#fff}header .ic{position:static;width:22px}
+.grab{display:block;width:38px;height:5px;border-radius:3px;background:var(--line);margin:0 auto 12px}
+.opt{display:flex;flex-wrap:wrap;gap:12px 24px;padding-block:0 22px}
+fieldset{border:0;margin:0;padding:0}legend{font-size:14px;color:var(--soft);padding:0 0 6px}
+.seg{display:inline-flex;background:var(--chip);border-radius:12px;padding:3px}
+.seg button{padding:0 14px;border-radius:9px}
+.seg [aria-pressed=true]{background:var(--sea);color:#fff;font-weight:500}
+#themes{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:10px;padding-block:18px 24px}
+#themes button{text-align:left;border-radius:18px;padding:14px;min-height:92px;display:flex;align-items:flex-end;color:#0d2238;background:var(--c)}
+#themes b{font-weight:800;font-size:22px;line-height:1.1}#themes span{font-size:14px;line-height:1.3}
+#themes .all{grid-column:1/-1;min-height:76px}
+.priv{border-top:1px solid var(--line);padding:10px 0 0;font-size:14px;color:var(--soft)}
+.priv label[hidden]{display:none}.priv a{display:flex;align-items:center;min-height:44px;color:var(--ink);font-size:16px}.priv label{display:flex;align-items:center;gap:12px;min-height:44px;color:var(--ink);font-size:16px}
+.priv input{appearance:none;width:51px;height:31px;border-radius:16px;background:var(--line);position:relative;margin:0 0 0 auto;flex:none;cursor:pointer}
+.priv input::after{content:"";position:absolute;width:27px;height:27px;border-radius:50%;background:#fff;top:2px;left:2px;transition:left .15s}
+.priv input:checked{background:#2a9d5c}.priv input:checked::after{left:22px}
+</style>
+<header><div class="w"><button id="gear" class="ib" aria-label="Settings"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9M16 4v6M8 14v6"/></svg></button><h1>Which<br>American<br>state?</h1><svg viewBox="0 0 340 340" aria-hidden="true"><defs><clipPath id="k"><circle cx="170" cy="170" r="160"/></clipPath></defs><g clip-path="url(#k)"><path fill="#0b4a8c" d="M0 0h340v340H0z"/><path fill="#c8402f" d="M0 10h340v32H0zM0 74h340v32H0zM0 138h340v32H0zM0 202h340v32H0zM0 266h340v32H0z"/></g><path d="M150 40c-46 0-80 34-80 78 0 56 80 132 80 132s80-76 80-132c0-44-34-78-80-78z" fill="#0d2238"/><path d="M150 68l14.7 31.8 34.8 4.1-25.7 23.8 6.8 34.3-30.6-17.1-30.6 17.1 6.8-34.3-25.7-23.8 34.8-4.1z" fill="#ffd34d"/></svg></div></header>
+<main class="w"><button id="day"><i id="dnum"></i><div><b>Daily Grid</b><span id="dtxt"></span></div></button>
+<div id="themes"></div>
+
+<div id="veil2" class="veil" hidden><div class="cho" role="dialog" aria-label="Settings"><i class="grab"></i><div class="opt"><fieldset><legend>Facts per game</legend><div class="seg" id="size"><button data-v="8">8</button><button data-v="12">12</button><button data-v="16">16</button></div></fieldset>
+</div></div></div>
+<div id="veil" class="veil" hidden><div class="cho" role="dialog" aria-labelledby="cttl"><i class="grab"></i><div class="ct"><h2 id="cttl" tabindex="-1"></h2></div><div id="copts"></div></div></div>
+</main></div>
+
+<div id="game" hidden>
+<style>
+.top{background:var(--sea);color:#fff;position:sticky;top:0;z-index:3;padding-top:env(safe-area-inset-top,0px)}
+.top .w{display:flex;align-items:center;gap:12px;padding-block:8px}
+.top h2{font-size:20px;font-weight:800;line-height:1.1;margin:0;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.top h2:focus{outline:0}
+.top .w{padding-left:6px}
+#cnt{font-weight:500;font-variant-numeric:tabular-nums}
+#prog{height:5px;background:#ffffff33}#prog i{display:block;height:100%;width:0;background:var(--sun);transition:width .25s}
+#res{text-align:center;padding:26px 0 18px;border-bottom:1px solid var(--line)}
+#res b{display:block;font-weight:800;font-size:64px;line-height:1}#res p{margin:8px 0 14px;font-size:18px}
+#squares{display:flex;flex-wrap:wrap;justify-content:center;gap:5px;margin-bottom:16px}#squares i{width:20px;height:20px;border-radius:6px;background:var(--red)}#squares .g{background:#2a9d5c}
+#share{background:var(--chip);border-radius:12px;padding:0 20px;font-weight:500}
+#list{padding-bottom:20px}
+.q{display:block;width:100%;text-align:left;padding:14px 0;font-size:17px;line-height:1.42;border-bottom:1px solid var(--line)}
+.q:active{transform:none}.q.cur{box-shadow:inset 0 0 0 100vmax var(--chip);margin-inline:-16px;padding-inline:16px;width:calc(100% + 32px)}
+.a{display:inline-block;margin-top:9px;padding:6px 13px;border-radius:10px;font-size:15px;background:var(--chip);color:var(--soft)}
+.a.on{background:var(--sea);color:#fff;font-weight:500}.a.ok{background:var(--okbg);color:var(--ok);font-weight:500}.a.ko{background:var(--redbg);color:var(--red);font-weight:500}
+.r{display:block;margin-top:8px;color:var(--soft);font-size:15px}
+.bar{position:sticky;bottom:0;z-index:3;background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+.bar .w{padding-block:10px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.acts{display:flex;gap:8px}.acts button{flex:1;border-radius:14px;padding:6px 10px;background:var(--chip);line-height:1.2;min-height:50px}
+.acts #main{background:var(--sun);color:#0d2238;font-weight:500}
+#shade{position:fixed;inset:0;z-index:4;background:#0003;cursor:pointer}
+#sheet{position:fixed;inset:auto 0 0;z-index:5;background:var(--bg);border-radius:22px 22px 0 0;box-shadow:0 -6px 30px #0006;max-height:72%;overflow-y:auto;overscroll-behavior:contain;padding-bottom:calc(14px + env(safe-area-inset-bottom,0px));animation:up .22s ease-out}
+@keyframes up{from{transform:translateY(60%)}}
+.sh{position:sticky;top:0;background:var(--bg);padding:12px 0 10px;z-index:1}
+.sh div{display:flex;align-items:center;gap:8px}.sh span{flex:1;font-size:17px;font-weight:500;font-variant-numeric:tabular-nums}
+.sh button{background:var(--chip)}.sh p{margin:8px 0 0;font-size:18px;line-height:1.35;font-weight:500}
+#sheet{max-width:760px;margin-inline:auto}@media(max-height:480px){#sheet{max-height:88%}header .w{height:120px}h1{font-size:44px;padding-top:18px}h1 br{display:none}}@media(min-width:760px){#themes{grid-template-columns:repeat(4,minmax(0,1fr))}#themes button{min-height:128px}}
+#chips{display:flex;flex-wrap:wrap;gap:8px}
+#chips button{background:var(--chip);border-radius:12px;padding:0 14px;flex:1 0 auto}
+#chips .u{background:none;box-shadow:inset 0 0 0 1.5px var(--line);color:var(--soft)}#chips .me{background:var(--sun);color:#0d2238;font-weight:500}
+</style>
+<div class="top"><div class="w"><button id="back" class="ib" aria-label="Back"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><h2 id="ttl" tabindex="-1"></h2><span id="cnt" class="sr"></span></div><div id="prog"><i></i></div></div>
+<main class="w"><div id="res" hidden><b id="score"></b><p id="verdict"></p><div id="squares" aria-hidden="true"></div><button id="share">Copy</button></div><div id="list"></div></main>
+<div class="bar" id="bar"><div class="w"><p id="msg" class="sr" aria-live="polite" aria-atomic="true"></p><div class="acts"><button id="show"></button><button id="main"></button></div></div></div>
+<div id="shade" hidden></div>
+<div id="sheet" role="dialog" aria-label="Pick a state" hidden><div class="w"><div class="sh"><i class="grab"></i><div><span id="sn"></span><button id="prev" class="ib" aria-label="Previous"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button id="next" class="ib" aria-label="Next"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><button id="close" class="ib" aria-label="Close"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><p id="sq"></p></div><div id="chips"></div></div></div>
+</div>
+
+
+
+
+<script>
+{
+const T=[
+{id:"news",n:"Headlines",c:"#ff9d8a",f:[
+["Florida","Four astronauts lift off for the first crewed flight beyond low Earth orbit since 1972.","Artemis II, on April 1."],
+["Kentucky","For the first time, a woman trains the winner of America's most famous horse race.","Cherie DeVaux, with Golden Tempo."],
+["Indiana","Its university wins the first national football title in its history.","The Hoosiers, in January."],
+["Washington","Its team wins Super Bowl LX, played in California.","The Seattle Seahawks, on February 8."],
+["New Jersey","It hosts the World Cup final.","At MetLife Stadium in East Rutherford, on July 19."],
+["Georgia","Rory McIlroy wins the same golf tournament there for the second year in a row.","The Masters, in Augusta."],
+["Virginia","It swears in its first female governor.","Abigail Spanberger, on January 17."],
+["Illinois","Barack Obama's presidential center is dedicated there.","In Chicago, on June 18."],
+["New York","It becomes the first state to put a moratorium on data centers.","In July."],
+["Michigan","Its university wins the men's college basketball title for the first time since 1989.","The Wolverines, in April."],
+["Ohio","Its future WNBA team gets a name: the Sirens.","In Cleveland. First season in 2028."],
+["Minnesota","Its hockey team wins a playoff series for the first time since 2015.","The Wild, in April."]]},
+{id:"joke",n:"No Joke",c:"#ffb45c",f:[
+["Michigan","A couple buys a community called Hell for just under $666,000.","In July."],
+["Connecticut","A man fights a black bear with a shovel for 40 minutes to save his goat.","In Bethlehem. Everyone survived, bear included."],
+["Wisconsin","A squirrel touches a power line and starts a grass fire.","In Eau Claire County. It stopped 15 feet from a house."],
+["Virginia","A raccoon that got drunk in a liquor store raises about $300,000 for an animal shelter.","Through merchandise. The break-in was in 2025."],
+["Florida","The cold stuns so many iguanas that a pizzeria puts them on a pizza.","In Palm Beach County, in February."],
+["Georgia","A second-grade teacher sets up a “fart corner” in the classroom.","No permission needed."],
+["Maryland","People burn their winter socks to welcome spring.","In Annapolis, a yearly tradition among sailors."],
+["Illinois","More than 250 people gather to try to move a giant sculpture by seven inches.","The Bean, in Chicago."],
+["Ohio","A man throws away a $100,000 lottery ticket, then digs it out of the garbage.","In Huron County, in June."],
+["New York","Groups of people keep climbing out of manholes, and nobody knows why.","In Brooklyn, Midtown and the Upper East Side."],
+["Pennsylvania","A sixth grader recites 1,067 digits of pi from memory.","In Royersford. It broke a 20-year school record."],
+["California","A bear steals honey from a library on Winnie-the-Pooh's 100th anniversary.","In October."]]},
+{id:"wild",n:"Animals on the Loose",c:"#7fd8c4",f:[
+["Tennessee","A pet kangaroo named Ollie runs off just before his daily walk.","In Mount Pleasant, in October."],
+["Washington","A chimpanzee gets past two electric fences, crosses a highway, then walks back home.","George, in Cle Elum, in December."],
+["Indiana","A small alligator named Irwin escapes after an animal show.","In Auburn, in June."],
+["Texas","A runaway calf walks up to the front door of a Walmart, then flees into a drainage tunnel.","In San Antonio. Police called it Moodini."],
+["Oklahoma","A dog named Bingo carries a live armadillo into the family home.","In Allen. He also carried it back out."],
+["Colorado","A man opens his truck and finds a bear in the passenger seat.","In Steamboat Springs, in June."],
+["Massachusetts","A baby turtle hatches with two heads.","A diamondback terrapin, found in Wellfleet."],
+["Maryland","An escaped cow blocks traffic on a busy beltway.","Near Baltimore, in October."],
+["South Carolina","Escaped piglets are detained for “fleeing and squealing.”","In October."],
+["California","A 2,000-pound sea lion named Chonkers becomes a star.","At Pier 39 in San Francisco, in April."],
+["Michigan","Two saddled horses board a city bus.","In Detroit. It was a publicity stunt."],
+["Ohio","A police officer ends up holding a pet raccoon in the middle of an arrest.","In Alliance, in October."]]},
+{id:"sky",n:"Wild Weather",c:"#8fd0f8",f:[
+["Illinois","It records more than 200 tornadoes, more than any other state.","Its previous record was 142, in 2024."],
+["Rhode Island","Nearly 38 inches of snow fall in 24 hours, a state record.","On February 22 and 23."],
+["Arizona","It hits 109°F in March, a national record that lasts two days.","In Martinez Lake, on March 18."],
+["Utah","It has its hottest year on record, beating one from the Dust Bowl.","All 29 counties set a record."],
+["Nebraska","The Morrill Fire becomes the largest wildfire in its history.","A record for the state."],
+["Alaska","While the rest of the country bakes, it has its coldest spring since 2013.","Its July was also the coldest since 2008."],
+["Maine","It has the warmest November in its records.","According to NOAA."],
+["Hawaii","Hurricanes Lala, Lowell and Nolo bring damaging weather.","During a very active Pacific season."],
+["Tennessee","People ski through the downtown of its second-largest city.","In Memphis, after Winter Storm Fern."],
+["Mississippi","A “fognado” is spotted after a winter storm.","After Winter Storm Fern, in January."],
+["Colorado","A “snownado” is caught on video.","In Divide, in February."],
+["Michigan","Floods hit homes near a lake, then the wind piles ice on top of them.","Near Black Lake, in April."]]}
+];
+
+const $=i=>document.getElementById(i),KEY="which-state-v1",uid=()=>Array.from(crypto.getRandomValues(new Uint8Array(9)),b=>b.toString(36).padStart(2,"0")).join("");
+let P={size:12,rare:0,best:{},seen:{},days:{},meas:true,dev:uid()},G=null,open=-1,armed=false,view="home";
+try{const s=JSON.parse(localStorage.getItem(KEY));if(s)P={...P,...s}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(P))}catch(e){}};save();
+const still=matchMedia("(prefers-reduced-motion:reduce)");
+const rng=a=>()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const shuffle=(a,r=Math.random)=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const day=(d=new Date)=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const fact=r=>T[r[0]].f[r[1]],land=i=>fact(G.q[i])[0],theme=id=>T.find(t=>t.id===id),fid=r=>T[r[0]].id+":"+fact(r)[0]+(fact(r)[4]?":"+fact(r)[4]:"");
+const TONE={},PLAN={};
+const sers=id=>{const a=T.findIndex(t=>t.id===id),t=T[a];if(!t)return[];
+ return Object.keys(TONE).map(k=>({k,q:t.f.map((f,b)=>[a,b]).filter(r=>fact(r)[4]?fact(r)[4]===k:(PLAN[id]?.[k]||"").split(",").includes(fact(r)[0]))})).filter(s=>s.q.length)};
+const tone=k=>TONE[k]||""+k;
+const name=id=>id==="mix"?"Big Mix":id==="day"?"Daily Grid":theme(id)?.n;
+const pct=(a,b)=>b?Math.round(100*a/b):null,show=p=>p==null?"–":p+" %";
+
+let db=null,queue=Promise.resolve(),timer=0;
+const send=d=>{if(db)queue=queue.then(()=>db.doc("plays/"+d.id).set(d)).catch(()=>{})};
+const track=now=>{if(!G||!P.meas)return;clearTimeout(timer);const go=()=>{if(!G)return;const L=G.log;L.sec=Math.round((L.end||Date.now())/1000-L.t/1000);send({...L})};if(now)go();else timer=setTimeout(go,1200)};
+addEventListener("error",()=>{if(G){G.log.err=(G.log.err||0)+1;track(true)}});
+document.addEventListener("visibilitychange",()=>{if(document.hidden&&G)track(true)});
+
+function go(v){view=v;$("home").hidden=v!=="home";$("game").hidden=v!=="game";}
+function streak(){let n=0;const d=new Date;if(P.days[day(d)]==null)d.setDate(d.getDate()-1);while(P.days[day(d)]!=null){n++;d.setDate(d.getDate()-1)}return n}
+function home(){
+ go("home");
+ const k=streak(),t=P.days[day()];
+ $("dnum").textContent=new Date().getDate();
+ $("dtxt").textContent=t!=null?t+" / 8"+(k>1?" · "+k+" days in a row":""):"";
+ for(const k of["size"])$(k).querySelectorAll("button").forEach(b=>{b.setAttribute("aria-pressed",+b.dataset.v===P[k]);b.onclick=()=>{P[k]=+b.dataset.v;save();home()}});
+ $("themes").innerHTML=T.map(t=>`<button style="--c:${t.c}" data-t="${t.id}"><b>${t.n}</b></button>`).join("")+`<button class="all" style="--c:#c9d6e2" data-t="mix"><b>Big Mix</b></button>`;
+ $("themes").querySelectorAll("button").forEach(b=>b.onclick=()=>b.dataset.t==="mix"?start("mix"):start(b.dataset.t));
+ 
+}
+if(0){$("remrow").hidden=false;$("rem").checked=!!P.rem;$("rem").onchange=async e=>{const on=e.target.checked;P.rem=await window.QPApp.remind(on)&&on;e.target.checked=P.rem;save()}}
+$("day").onclick=()=>start("day");
+let from=null;
+function choose(id){
+ from=document.activeElement;$("cttl").textContent=name(id);
+ const line=(s,a,c)=>`<button data-s="${s}"><b>${a}</b><em>${c}</em></button>`,bs=k=>P.best[k]!=null?P.best[k]+" %":"";
+ $("copts").innerHTML=sers(id).map(s=>line(s.k,tone(s.k),bs(id+"/"+s.k))).join("")+line("","Random",bs(id));
+ $("copts").querySelectorAll("button").forEach(b=>b.onclick=()=>{$("veil").hidden=true;start(id,b.dataset.s)});
+ $("veil").hidden=false;$("cttl").focus({preventScroll:true});
+}
+const after=()=>{const id=G.id,n=sers(id).find(s=>P.best[id+"/"+s.k]==null&&s.k!==G.s);if(n)start(id,n.k);else{leave();choose(id)}};
+const unchoose=()=>{$("veil").hidden=true;from?.focus({preventScroll:true})};
+$("veil").onclick=e=>{if(e.target===$("veil"))unchoose()};
+function start(id,s=""){
+ const daily=id==="day",r=daily?rng(+day().replaceAll("-","")):Math.random,size=daily?8:P.size,refs=[];
+ T.forEach((t,a)=>{if(daily||id==="mix"||t.id===id)t.f.forEach((f,b)=>refs.push([a,b]))});
+ shuffle(refs,r);if(!daily)refs.sort((x,y)=>(P.seen[fid(x)]||0)-(P.seen[fid(y)]||0));
+ const used=new Set();let q=[],rare=0;const max=!daily&&P.rare?99:Math.floor(size/6);
+ if(s)q=[...sers(id).find(x=>x.k===s).q];else for(const x of refs){const f=fact(x);if(q.length===size)break;if(used.has(f[0])||(f[3]&&rare>=max))continue;if(f[3])rare++;used.add(f[0]);q.push(x)}
+ q.forEach(x=>P.seen[fid(x)]=(P.seen[fid(x)]||0)+1);save();
+ const n=q.length;shuffle(q,r);
+ G={id,s,q,A:Array(n).fill(""),K:Array(n).fill(false),X:Array(n).fill(false),done:false,tries:0,first:null,
+  log:{id:uid(),th:id,sr:s,n,rare:P.rare,t:Date.now(),dev:P.dev,placed:0,checks:0,first:null,good:[],bad:[],found:false,shown:false,sec:0,v:2}};
+ open=0;play();scrollTo(0,0);track(true);
+}
+const won=()=>G.done||G.K.every(Boolean);
+function play(){go("game");$("ttl").textContent=G.s?tone(G.s):name(G.id);disarm();status();draw()}
+function say(t,bad){$("msg").textContent=t;$("msg").style.color=bad?"var(--red)":""}
+function status(){const l=G.A.filter(x=>!x).length;say(l?"Tap a fact to pick its state.":"All set, check your answers.")}
+function disarm(){armed=false;$("show").textContent=won()?"Home":"Answers";$("main").textContent=won()?(G.id==="day"?"Big Mix":G.s?"Next":"Play again"):"Check"}
+const app=window.QPApp;
+function pick(c){app?.tap();
+ const i=open,j=G.A.indexOf(c),old=G.A[i],N=G.A.length;
+ if(j>=0&&j!==i){G.A[j]=old;G.X[j]=false}
+ G.A[i]=c;G.X[i]=false;
+ let n=-1;for(let k=1;k<N;k++){const m=(i+k)%N;if(!G.A[m]){n=m;break}}
+ open=old?-1:n;disarm();
+ if(j>=0&&j!==i)say(old?"Swapped with no. "+(j+1)+".":c+" moved from no. "+(j+1)+".");else status();
+ G.log.placed=Math.max(G.log.placed,G.A.filter(Boolean).length);track();draw();
+ if(open<0)$("main").focus({preventScroll:true});
+}
+function draw(){
+ const N=G.A.length,p=won()?N:G.A.filter(Boolean).length;
+ $("cnt").textContent=p+"/"+N;$("prog").firstChild.style.width=100*p/N+"%";
+ $("res").hidden=!won();$("bar").hidden=!won()&&!G.tries&&G.A.includes("");$("show").hidden=!won()&&!G.tries;
+ if(won()){const f=G.first||0;$("score").textContent=f+"/"+N;$("verdict").textContent=G.first==null?"":f===N?"Perfect!":"";
+  $("squares").innerHTML=G.q.map((r,i)=>`<i class="${G.log.good.includes(fid(r))?"g":""}"></i>`).join("");$("share").textContent=window.QPApp?"Share":"Copy"}
+ $("list").innerHTML=G.q.map((r,i)=>{const f=fact(r),ok=G.K[i]||G.done,bad=G.X[i]&&!ok;
+  return`<button class="q${open===i?" cur":""}" data-q="${i}">${f[1]}<br><span class="a ${ok?"ok":bad?"ko":G.A[i]?"on":""}">${ok?f[0]:bad?G.A[i]:G.A[i]||"?"}</span>${ok?`<span class="r">${f[2]}</span>`:""}</button>`}).join("");
+ sheet();
+}
+function sheet(){
+ const s=$("sheet"),was=s.hidden;s.hidden=$("shade").hidden=open<0;$("game").style.paddingBottom="";if(open<0)return;
+ const f=fact(G.q[open]);$("sn").textContent=(open+1)+"/"+G.q.length;$("sq").textContent=f[1];
+ $("chips").innerHTML=G.q.map((_,i)=>land(i)).sort((a,b)=>a.localeCompare(b,"en")).filter(c=>!G.K[G.A.indexOf(c)]).map(c=>{const j=G.A.indexOf(c);return`<button data-c="${c}" class="${j===open?"me":j>=0?"u":""}">${c}</button>`}).join("");
+ s.scrollTop=0;$("game").style.paddingBottom=s.offsetHeight+"px";
+ const el=document.querySelectorAll(".q")[open],y=el.getBoundingClientRect().top+scrollY-$("game").querySelector(".top").offsetHeight-8;
+ scrollTo({top:y,behavior:still.matches?"auto":"smooth"});if(was)$("close").focus({preventScroll:true});
+}
+function step(d){const N=G.q.length;let i=open;do i=(i+d+N)%N;while(G.K[i]);open=i;draw()}
+function close(){const i=open;open=-1;draw();document.querySelectorAll(".q")[i]?.focus({preventScroll:true})}
+$("prev").onclick=()=>step(-1);$("next").onclick=()=>step(1);$("close").onclick=$("shade").onclick=close;
+$("chips").onclick=e=>{const b=e.target.closest("button");if(b)pick(b.dataset.c)};
+addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("veil").hidden)unchoose();if(e.key==="Escape"&&G&&open>=0)close()});
+$("list").onclick=e=>{const b=e.target.closest("button");if(!b)return;const i=+b.dataset.q;if(G.K[i]||G.done)return;open=i;draw()};
+function finish(){G.log.end=Date.now();if(G.id==="day"&&P.days[day()]==null)P.days[day()]=G.first||0;save();track(true);scrollTo(0,0)}
+$("main").onclick=()=>{
+ if(won())return G.s?after():start(G.id==="day"?"mix":G.id);
+ const l=G.A.filter(x=>!x).length;
+ if(l){open=G.A.indexOf("");disarm();say(l+(l>1?" facts":" fact")+" left without a state.",true);draw();return}
+ const N=G.A.length;G.tries++;G.log.checks++;
+ G.A.forEach((c,i)=>{G.K[i]=c===land(i);G.X[i]=!G.K[i]});
+ const n=G.K.filter(Boolean).length;
+ if(G.first==null){G.first=G.log.first=n;G.q.forEach((r,i)=>G.log[G.K[i]?"good":"bad"].push(fid(r)));const p=pct(n,N),k=G.id+(G.s?"/"+G.s:"");if(P.best[k]==null||p>P.best[k])P.best[k]=p;save()}
+ app?.result(n===N);open=-1;disarm();if(n===N){G.log.found=true;finish()}else track(true);draw();if(n<N)scrollTo(0,0);
+ say(n===N?(G.tries===1?"All correct!":"All correct in "+G.tries+" tries."):n+" / "+N+" correct. Fix the others.");
+};
+$("show").onclick=()=>{
+ if(won()){leave();return}
+ if(!armed){armed=true;$("show").textContent="Sure?";return}
+ G.done=true;G.log.shown=true;open=-1;finish();disarm();draw();say("All answers are shown.");
+};
+function leave(){track(true);clearTimeout(timer);G=null;open=-1;home();scrollTo(0,0)}
+$("back").onclick=leave;
+$("share").onclick=async()=>{const t="Which American State? "+name(G.id)+(G.s?", "+tone(G.s):"")+(G.id==="day"?", "+new Date().toLocaleDateString("en-US"):"")+": "+(G.first||0)+" / "+G.q.length;if(app){app.share(t);return}try{await navigator.clipboard.writeText(t);$("share").textContent="Copied"}catch(e){$("share").textContent=t}};
+
+const drag=(el,shut)=>{let y=null,d=0;el.addEventListener("touchstart",e=>{y=el.scrollTop>0?null:e.touches[0].clientY;d=0},{passive:true});
+ el.addEventListener("touchmove",e=>{if(y==null)return;d=e.touches[0].clientY-y;el.style.transform=d>0?"translateY("+d+"px)":""},{passive:true});
+ el.addEventListener("touchend",()=>{el.style.transform="";if(y!=null&&d>70)shut();y=null})};
+drag($("sheet"),close);drag($("veil").firstElementChild,unchoose);
+const shutSet=()=>{$("veil2").hidden=true;$("gear").focus({preventScroll:true})};
+drag($("veil2").firstElementChild,shutSet);
+$("gear").onclick=()=>{$("veil2").hidden=false};$("veil2").onclick=e=>{if(e.target===$("veil2"))shutSet()};
+addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("veil2").hidden)shutSet()});
+home();
+}
+</script></body></html>
